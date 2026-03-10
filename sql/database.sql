@@ -89,9 +89,9 @@ CREATE TABLE IF NOT EXISTS pedido_detalles (
 -- ========================================
 -- Estos datos son para testing y demostración
 INSERT INTO productos (nombre, descripcion, precio, stock) VALUES
+('Biberón 150ml', 'Biberón compacto de 150ml, ideal para primeros días del bebé', 12.99, 30),
 ('Biberón 250ml', 'Biberón de alta calidad de 250ml, libre de BPA, diseño ergonómico ideal para bebés de 0-6 meses', 15.99, 50),
 ('Tetina flujo lento', 'Tetina de silicona suave con flujo lento, perfecta para recién nacidos y lactantes', 8.50, 100),
-('Biberón 150ml', 'Biberón compacto de 150ml, ideal para primeros días del bebé', 12.99, 30),
 ('Tetina flujo medio', 'Tetina de silicona con flujo medio, recomendada para bebés de 3-6 meses', 9.00, 75);
 
 INSERT INTO clientes (nombre, email, telefono, direccion) VALUES
